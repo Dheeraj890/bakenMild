@@ -1,0 +1,5 @@
+com\dabble\account\controllerTest\SampleTest.class
+com\dabble\account\controllerTest\UserControllerTest.class
+com\dabble\account\modelTest\RoleTest.class
+com\dabble\account\setup\StandaloneMvcTestViewResolver.class
+com\dabble\account\modelTest\UserTest.class
